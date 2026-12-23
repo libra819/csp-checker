@@ -1,0 +1,4 @@
+{
+  "name": { "message": "CSP 檢測器" },
+  "description": { "message": "檢查目前網頁的 Content Security Policy 是否能有效防禦 XSS。使用 Google 開源的 csp_evaluator 核心，全程在本機分析。" }
+}

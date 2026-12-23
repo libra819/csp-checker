@@ -1,0 +1,4 @@
+{
+  "name": { "message": "CSP Checker" },
+  "description": { "message": "Checks whether a page's Content Security Policy mitigates XSS. Runs locally, using Google's open source csp_evaluator." }
+}
